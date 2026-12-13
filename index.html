@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Mapiq: Unit Converter</title>
+  <style>
+    :root {
+      --bg-top: #E7F8EC;
+      --bg-bottom: #CDEFD8;
+      --card: #F8FEFA;
+      --subtle: #E9F8EE;
+      --primary: #1B7F4B;
+      --ink: #0D331E;
+      --muted: #3E6C51;
+      --border: #9ADBB3;
+      --badge: #D0F2DB;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 16px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      color: var(--ink);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .header-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 10px rgba(13, 51, 30, 0.06);
+    }
+    .pill {
+      display: inline-block;
+      background: var(--badge);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.02em;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-bottom: 12px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: var(--primary);
+    }
+    p {
+      margin: 0 0 10px;
+      font-size: 15px;
+      color: var(--ink);
+    }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .highlight-box {
+      background: var(--subtle);
+      border-left: 4px solid var(--primary);
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      color: var(--ink);
+      margin-top: 8px;
+    }
+    a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 18px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header-card">
+      <span class="pill">Offline • No Ads • No Account</span>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">
+        <strong>Mapiq: Unit Converter</strong> (<code>com.aistudio.naapconverter.kvnqmp</code>) &middot; Effective Date: December 12, 2026
+      </p>
+    </header>
+
+    <section class="section">
+      <h2>1. Overview</h2>
+      <p>
+        Mapiq: Unit Converter ("Mapiq", "we", "our") is designed to operate privately and entirely on your device.
+        We do not require user registration or login, we do not display advertisements, and we do not sell, rent, or trade personal data.
+      </p>
+      <div class="highlight-box">
+        <strong>Summary:</strong> All global and local unit conversions run offline on your device. We do not collect personal information, usage analytics, or location data.
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>2. Information We Do Not Collect</h2>
+      <p>Mapiq does not collect, harvest, or transmit any of the following:</p>
+      <ul>
+        <li>Personal identifiers (such as your name, email address, phone number, or account credentials).</li>
+        <li>Device location (GPS, Wi-Fi, or coarse/fine location — country/region selection is chosen manually by you).</li>
+        <li>Advertising IDs, behavioral analytics, crash telemetry, or cross-app tracking identifiers.</li>
+        <li>Contacts, photos, media files, microphone, or camera data.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>3. On-Device Data Storage</h2>
+      <p>
+        To provide a fast, offline-first experience, Mapiq stores your app preferences and offline reference tables strictly on your device using Android Room Database and Jetpack DataStore:
+      </p>
+      <ul>
+        <li>Selected measurement region/country profile (for country-aware local units).</li>
+        <li>Recently selected unit categories and unit pairs.</li>
+        <li>Your pinned quick conversion pairs.</li>
+        <li>Pre-bundled and cached currency exchange rates, including any custom exchange rate overrides you set manually.</li>
+      </ul>
+      <p>
+        This local data remains solely on your device (and standard Android OS backup if enabled in your device settings) and is never uploaded to our servers.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>4. Optional Currency Rate Sync &amp; Permissions</h2>
+      <p>
+        Mapiq includes pre-bundled offline currency exchange rates so currency conversions work without an internet connection.
+      </p>
+      <p>
+        The app declares Android's standard <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions solely for the optional <strong>Sync Rates</strong> feature.
+        Only when you tap <strong>Sync Rates</strong>, Mapiq sends a standard HTTPS request to the public exchange-rate API (<code>open.er-api.com</code>) to download the latest USD-based reference rates and cache them locally on your device. No personal data, account details, or device identifiers are included in this request.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>5. Clipboard Access</h2>
+      <p>
+        When you tap the <strong>Copy</strong> button on a converted result, Mapiq places that converted number into your device's system clipboard at your explicit action. Mapiq never reads your clipboard in the background.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>
+        Because all preferences, pinned pairs, and cached exchange rates are stored locally on your device, you have full control over them. You can reset custom or cached rates inside the <strong>Rates</strong> tab at any time, or delete all app data by clearing storage in Android Settings or uninstalling the app.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Mapiq does not knowingly collect any personal information from children under the age of 13 or any other users. The app functions as an offline utility safe for general audiences.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy if app functionality changes in future releases. Any updates will be reflected with a revised effective date in this document and inside the app.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have questions or concerns about this Privacy Policy or Mapiq's data practices, please contact us at:
+        <br />
+        <a href="mailto:anirban.knite@gmail.com">anirban.knite@gmail.com</a>
+      </p>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Mapiq: Unit Converter. Built for offline privacy.
+    </footer>
+  </main>
+</body>
+</html>
